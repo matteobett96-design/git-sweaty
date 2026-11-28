@@ -18341,5 +18341,18 @@
     "start_date_local": "2026-11-27T17:50:41Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 7770.7,
+    "elevation_gain": 630.0,
+    "id": "21151784073",
+    "moving_time": 5281.0,
+    "name": "Sessione di sci fuoripista mattutina",
+    "raw_activity_type": "BackcountrySki",
+    "raw_type": "BackcountrySki",
+    "start_date_local": "2026-11-28T08:14:24Z",
+    "type": "BackcountrySki",
+    "year": 2026
   }
 ]
