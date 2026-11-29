@@ -18354,5 +18354,18 @@
     "start_date_local": "2026-11-28T08:14:24Z",
     "type": "BackcountrySki",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 6011.1,
+    "elevation_gain": 136.0,
+    "id": "21163218706",
+    "moving_time": 1740.0,
+    "name": "Corsa mattutina",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T10:39:38Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

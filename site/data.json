@@ -12707,6 +12707,15 @@
       "type": "BackcountrySki",
       "url": "https://www.strava.com/activities/21151784073",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 10,
+      "name": "Corsa mattutina",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21163218706",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -24106,6 +24115,15 @@
           "distance": 10331.1,
           "elevation_gain": 40.0,
           "moving_time": 3201.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21163218706"
+          ],
+          "count": 1,
+          "distance": 6011.1,
+          "elevation_gain": 136.0,
+          "moving_time": 1740.0
         }
       },
       "Walk": {
@@ -25223,7 +25241,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T22:00:24.768865+00:00",
+  "generated_at": "2026-11-29T22:00:11.449763+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/60394906",
   "repo": "matteobett96-design/git-sweaty",
