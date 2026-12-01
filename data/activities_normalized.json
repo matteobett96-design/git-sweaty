@@ -18367,5 +18367,18 @@
     "start_date_local": "2026-11-29T10:39:38Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21180549907",
+    "moving_time": 5359.0,
+    "name": "Allenamento con i pesi serale",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-30T18:08:46Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
