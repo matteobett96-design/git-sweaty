@@ -18406,5 +18406,31 @@
     "start_date_local": "2026-12-02T18:16:16Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 10354.1,
+    "elevation_gain": 40.0,
+    "id": "21217149408",
+    "moving_time": 3232.0,
+    "name": "Corsa serale",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T18:15:27Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21229523051",
+    "moving_time": 4786.0,
+    "name": "Allenamento con i pesi serale",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-04T18:24:54Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
