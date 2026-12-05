@@ -18432,5 +18432,18 @@
     "start_date_local": "2026-12-04T18:24:54Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 12006.6,
+    "elevation_gain": 61.0,
+    "id": "21235952819",
+    "moving_time": 3638.0,
+    "name": "Corsa dell'ora di pranzo",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T11:12:48Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
