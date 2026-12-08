@@ -18445,5 +18445,18 @@
     "start_date_local": "2026-12-05T11:12:48Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 13273.8,
+    "elevation_gain": 14.0,
+    "id": "21261645366",
+    "moving_time": 4091.0,
+    "name": "Corsa pomeridiana",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T14:56:19Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

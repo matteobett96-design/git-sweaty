@@ -12770,6 +12770,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21235952819",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 14,
+      "name": "Corsa pomeridiana",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21261645366",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -24205,6 +24214,15 @@
           "distance": 12006.6,
           "elevation_gain": 61.0,
           "moving_time": 3638.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21261645366"
+          ],
+          "count": 1,
+          "distance": 13273.8,
+          "elevation_gain": 14.0,
+          "moving_time": 4091.0
         }
       },
       "Walk": {
@@ -25349,7 +25367,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:14:11.232295+00:00",
+  "generated_at": "2026-12-08T03:57:54.726736+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/60394906",
   "repo": "matteobett96-design/git-sweaty",
