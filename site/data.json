@@ -12797,6 +12797,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21310728623",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 11,
+      "name": "Corsa dell'ora di pranzo",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21318337410",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -24250,6 +24259,15 @@
           "distance": 8015.2,
           "elevation_gain": 42.0,
           "moving_time": 2527.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21318337410"
+          ],
+          "count": 1,
+          "distance": 12015.7,
+          "elevation_gain": 45.0,
+          "moving_time": 3558.0
         }
       },
       "Walk": {
@@ -25403,7 +25421,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:22:01.512699+00:00",
+  "generated_at": "2026-12-13T05:48:13.691242+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/60394906",
   "repo": "matteobett96-design/git-sweaty",
