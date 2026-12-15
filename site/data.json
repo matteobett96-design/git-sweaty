@@ -12806,6 +12806,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21318337410",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 18,
+      "name": "Allenamento con i pesi serale",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21345902790",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -25417,11 +25426,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 6328.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21345902790"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4701.0
         }
       }
     }
   },
-  "generated_at": "2026-12-14T05:24:49.849614+00:00",
+  "generated_at": "2026-12-15T11:48:29.009699+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/60394906",
   "repo": "matteobett96-design/git-sweaty",
