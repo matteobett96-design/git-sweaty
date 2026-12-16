@@ -18510,5 +18510,18 @@
     "start_date_local": "2026-12-14T18:17:54Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21357417968",
+    "moving_time": 4650.0,
+    "name": "HIIT serale",
+    "raw_activity_type": "Workout",
+    "raw_type": "HighIntensityIntervalTraining",
+    "start_date_local": "2026-12-15T18:16:40Z",
+    "type": "HighIntensityIntervalTraining",
+    "year": 2026
   }
 ]
