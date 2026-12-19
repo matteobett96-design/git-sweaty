@@ -12851,6 +12851,15 @@
       "type": "HighIntensityIntervalTraining",
       "url": "https://www.strava.com/activities/21390872076",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 9,
+      "name": "Sessione di sci fuoripista mattutina",
+      "subtype": "BackcountrySki",
+      "type": "BackcountrySki",
+      "url": "https://www.strava.com/activities/21397025324",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22795,6 +22804,15 @@
           "distance": 7770.7,
           "elevation_gain": 630.0,
           "moving_time": 5281.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21397025324"
+          ],
+          "count": 1,
+          "distance": 6550.6,
+          "elevation_gain": 608.0,
+          "moving_time": 4855.0
         }
       },
       "GravelRide": {
@@ -25511,7 +25529,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:28:03.354320+00:00",
+  "generated_at": "2026-12-19T18:59:29.533584+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/60394906",
   "repo": "matteobett96-design/git-sweaty",
