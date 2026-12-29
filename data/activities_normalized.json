@@ -18601,5 +18601,18 @@
     "start_date_local": "2026-12-23T17:54:42Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 10165.6,
+    "elevation_gain": 5.0,
+    "id": "21506879307",
+    "moving_time": 2954.0,
+    "name": "Corsa mattutina",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T10:32:09Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
